@@ -1,0 +1,231 @@
+/* RESET */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+h1, h2, h3 {
+    margin: 0;
+}
+
+/* HEADER */
+.Header {
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 10px;
+}
+
+.Logo {
+    border-radius: 50%;
+    width: 70px;
+    height: 70px;
+    border: solid black;
+}
+
+/* NAVIGATION */
+.navigation {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+}
+
+.navigation ul {
+    list-style: none;
+    display: flex;
+    padding: 0;
+    margin: 0;
+}
+
+.navigation li {
+    margin: 0 15px;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+}
+
+.navigation a:hover {
+    color: tan;
+}
+
+/* HOME */
+.home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 20px;
+    flex-wrap: wrap;
+}
+
+.left-content {
+    width: 400px;
+    background: #3b2f2f;
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.left-content h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.left-content ul {
+    padding-left: 20px;
+}
+
+.left-content li {
+    margin: 8px 0;
+}
+
+.left-content p {
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: tan;
+    color: black;
+}
+
+.right-content {
+    width: 400px;
+    text-align: center;
+}
+
+.right-content img,
+.right-content video {
+    width: 100%;
+    border-radius: 12px;
+    border: 2px solid black;
+}
+
+/* ABOUT */
+.About {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.About h3 {
+    font-size: 30px;
+    flex: 1;
+}
+
+.About p {
+    max-width: 800px;
+    margin: 20px auto;
+    text-align: justify;
+    line-height: 1.6;
+}
+
+.About img {
+    display: block;
+    margin: 20px auto;
+}
+
+.Myphoto {
+    height: 90px;
+    width: 90px;
+    border-radius: 50%;
+    border: solid black;
+}
+
+/* SERVICES */
+.services {
+    padding: 50px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.services-container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.video-box video,
+.slider-box {
+    width: 400px;
+    height: 250px;
+    border-radius: 12px;
+    border: 2px solid black;
+}
+
+.slider-box {
+    overflow: hidden;
+}
+
+.slider {
+    display: flex;
+    width: 400%;
+    animation: slide 16s infinite;
+}
+
+.slider img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+@keyframes slide {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(0); }
+
+    30% { transform: translateX(-100%); }
+    50% { transform: translateX(-100%); }
+
+    55% { transform: translateX(-200%); }
+    75% { transform: translateX(-200%); }
+
+    80% { transform: translateX(-300%); }
+    100% { transform: translateX(-300%); }
+}
+
+/* CONTACT */
+.contact .container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.contact .box {
+    background: black;
+    padding: 30px;
+}
+
+.contact input{
+    width: 70%;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+.contact textarea {
+    width: 95%;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.footermain {
+    background-color: beige;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
